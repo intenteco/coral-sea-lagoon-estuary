@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "coral-sea-lagoon-estuary",
+  "domain": "biosphere",
+  "asset_kind": "water",
+  "work_packet": "TW-10",
+  "biome_id": "fnq-daintree-wet-tropics",
+  "entity_iri": "https://ecopunk.org/entity/hydrology/coral-sea-lagoon-estuary",
+  "entry_source": "source/coral-sea-lagoon-estuary.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

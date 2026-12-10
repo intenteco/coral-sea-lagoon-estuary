@@ -1,0 +1,16 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/hydrology/coral-sea-lagoon-estuary> a ecopunk:WaterBody ;
+    dct:title "Coral Sea Lagoon Estuary" ;
+    ecopunk:biomeId "fnq-daintree-wet-tropics" ;
+    ecopunk:hasWadeEntry <https://ecopunk.org/entity/hydrology/coral-sea-lagoon-estuary#wade-entry> ;
+    ecopunk:hasWatercraftLane <https://ecopunk.org/entity/hydrology/coral-sea-lagoon-estuary#watercraft-lane> ;
+    ecopunk:groundContact "base_y_0_skirt_1_5m" ;
+    ecopunk:gridSide "17"^^xsd:integer ;
+    ecopunk:authoredNotSurvey "true"^^xsd:boolean ;
+    ecopunk:coarseLat "-16.5"^^xsd:decimal ;
+    ecopunk:coarseLon "145.47"^^xsd:decimal ;
+    ecopunk:epochFrom 2013 ;
+    ecopunk:epochTo 2026 .
