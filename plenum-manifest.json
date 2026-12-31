@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/hydrology/coral-sea-lagoon-estuary",
+  "@id": "https://ns.civics.au/ecopunk/entity/hydrology/coral-sea-lagoon-estuary",
   "slug": "coral-sea-lagoon-estuary",
   "title": "Coral Sea Lagoon Estuary",
   "source_repo": "eco-intent",
