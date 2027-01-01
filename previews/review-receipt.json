@@ -19,7 +19,7 @@
       0.9402499794960022,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 3708,
     "vertex_count": 1872,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 62912,
-    "path": "\\/?/<workspace>/eco-intent/coral-sea-lagoon-estuary/dist/coral-sea-lagoon-estuary.10d",
-    "sha256": "4a5f6fa401194abce7216b0371e5784f916f2abc7fcd3bb09e671270fcd9a42e"
+    "bytes": 546304,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\coral-sea-lagoon-estuary\\subd\\export\\coral-sea-lagoon-estuary-pbr.10d",
+    "sha256": "05eb49ade215a950458824717e1ea8e3bb9fcbfecdef8dcab3d90273b568d73c"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 308005,
+      "bytes": 4796776,
       "camera_distance_applied": 75.28013610839844,
       "camera_distance_requested": 75.28013610839844,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "e9c4b5baaca54400ffa425293e3be491e58dda841d7706433c9a3307dfe400c9",
+      "sha256": "91abce286c9c820763bc0713e56458f47030bee4264a637b039e519f2f488042",
       "width": 2048
     },
     {
-      "bytes": 160285,
+      "bytes": 4723086,
       "camera_distance_applied": 75.28013610839844,
       "camera_distance_requested": 75.28013610839844,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "ca2c681de0b9dcd7cc9894aa0518c7600c7badc31e892a474ab38d89abfb3390",
+      "sha256": "4fc6c02d85cebd758666dad3e386e0f06d5db95a429ad6a92ef4ca3aa2c7eebd",
       "width": 2048
     },
     {
-      "bytes": 164229,
+      "bytes": 4718819,
       "camera_distance_applied": 75.28013610839844,
       "camera_distance_requested": 75.28013610839844,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "595e42fdaecd919798d1d4e7533b9f09e3f07bdfda86021c27141114bb14ba7c",
+      "sha256": "dac2bc6a3d535c6fbf457f6e7aaa16294605eba1e453b6251c7e40194a318624",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-10",
-  "slug": "coral-sea-lagoon-estuary",
-  "inspected_by_generator": false
+  ]
 }
