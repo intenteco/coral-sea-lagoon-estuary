@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 546816,
-    "path": "\\\\?\\C:\\github\\eco-intent\\coral-sea-lagoon-estuary\\dist\\coral-sea-lagoon-estuary-pbr.10d",
+    "path": "coral-sea-lagoon-estuary/dist/coral-sea-lagoon-estuary-pbr.10d",
     "sha256": "bb938ecd73958ac1134cc366a07aa660c2c37516bc1f42958a5b349b93207dc7"
   },
   "textures": {
